@@ -44,8 +44,8 @@ Every skill includes a `before.*` and `after.*` fixture under `examples/<skill-n
 The **Northline Agent Skill Library Pro** (€49 one-time on Payhip / €51 on Gumroad) expands all 8 skills with full Pro rulebooks, GitHub Actions CI workflow templates, strict/balanced severity presets, Claude Code + Cursor + Codex config packs, and the complete before/after benchmark suite:
 
 - Gallery & Previews: https://northlinesystems.pages.dev/skills
-- Payhip (€49): https://payhip.com/b/Tj2sz
-- Gumroad (€51): https://northlinesystems.gumroad.com
+- Payhip (€49): https://payhip.com/b/8GKRF
+- Gumroad (€51): https://northlinesystems.gumroad.com/l/zjlxmu
 
 ## Disclaimers
 
