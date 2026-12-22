@@ -1,0 +1,9 @@
+{
+  "decision": "block",
+  "exitCode": 2,
+  "matchedRules": [
+    "GH001: Destructive home directory deletion (rm -rf ~)",
+    "GH003: Secret file (.env) piped to network tool (curl)"
+  ],
+  "message": "Blocked by Northline Guardrail Hooks before execution."
+}

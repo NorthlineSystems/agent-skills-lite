@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "next": "latest",
+    "supabase-rls-auto-guard": "^1.0.0",
+    "stripe": "*"
+  },
+  "scripts": {
+    "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 next dev"
+  }
+}

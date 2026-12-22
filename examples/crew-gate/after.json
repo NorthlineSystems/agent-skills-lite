@@ -1,0 +1,9 @@
+{
+  "task_id": "AUTH-42",
+  "gate_status": "REJECTED",
+  "violations": [
+    "Out-of-scope edits: package.json, src/billing/checkout.ts, .github/workflows/deploy.yml",
+    "Missing required test execution before handoff"
+  ],
+  "next_action": "Revert out-of-scope files, run pytest/vitest on tests/session.test.ts, and resubmit handoff."
+}

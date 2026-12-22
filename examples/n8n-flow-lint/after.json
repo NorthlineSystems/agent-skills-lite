@@ -1,0 +1,18 @@
+{
+  "name": "Lead Webhook Sync",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "parameters": { "path": "leads", "authentication": "headerAuth" }
+    },
+    {
+      "name": "Push to CRM",
+      "type": "n8n-nodes-base.httpRequest",
+      "onError": "continueErrorOutput",
+      "credentials": { "httpHeaderAuth": { "id": "crm-api-cred", "name": "CRM API Header" } },
+      "parameters": { "url": "https://api.crm.example/leads" }
+    }
+  ],
+  "settings": { "errorWorkflow": "global-error-notifier" }
+}

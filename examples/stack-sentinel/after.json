@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "next": "15.1.6",
+    "@supabase/supabase-js": "2.48.1",
+    "stripe": "17.6.0"
+  },
+  "scripts": {
+    "dev": "next dev"
+  }
+}

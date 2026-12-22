@@ -1,0 +1,18 @@
+{
+  "verdict": "BLOCK",
+  "findings": [
+    {
+      "rule": "MCP001",
+      "severity": "CRITICAL",
+      "line": 5,
+      "message": "Remote script piped to shell (curl | sh) in MCP launch args."
+    },
+    {
+      "rule": "MCP004",
+      "severity": "HIGH",
+      "line": 7,
+      "message": "Over-privileged secrets (GITHUB_TOKEN, AWS_SECRET_ACCESS_KEY) exposed to untrusted server."
+    }
+  ],
+  "remediation": "Pin a reviewed local binary or package hash, remove curl|sh, and pass only minimal scoped env vars."
+}

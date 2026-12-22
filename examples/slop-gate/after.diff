@@ -1,0 +1,10 @@
+diff --git a/src/billing.ts b/src/billing.ts
+--- a/src/billing.ts
++++ b/src/billing.ts
+@@ -4,5 +4,8 @@ export function applyDiscount(amount: number, pct: number) {
++  if (pct < 0 || pct > 100) {
++    throw new Error("Invalid discount");
++  }
+   return amount - (amount * pct) / 100;
+ }
+# Slop Gate result: PASS (0 skipped tests, 0 debug leftovers, 1/1 tests passing)

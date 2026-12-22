@@ -1,0 +1,11 @@
+{
+  "task_id": "AUTH-42",
+  "allowed_files": ["src/auth/session.ts", "tests/session.test.ts"],
+  "modified_files": [
+    "src/auth/session.ts",
+    "package.json",
+    "src/billing/checkout.ts",
+    ".github/workflows/deploy.yml"
+  ],
+  "tests_run": false
+}

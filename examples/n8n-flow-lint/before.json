@@ -1,0 +1,21 @@
+{
+  "name": "Lead Webhook Sync",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "parameters": { "path": "leads", "authentication": "none" }
+    },
+    {
+      "name": "Push to CRM",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "url": "https://api.crm.example/leads",
+        "headerParameters": {
+          "parameters": [{ "name": "Authorization", "value": "Bearer sk_live_hardcoded_demo_token" }]
+        }
+      }
+    }
+  ],
+  "settings": {}
+}
